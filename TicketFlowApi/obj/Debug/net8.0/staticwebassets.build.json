@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "jqImJ3iTaI/rEbTHiS8E7l26jECaiul1bmsOwVcUdr8=",
+  "Source": "TicketFlowApi",
+  "BasePath": "_content/TicketFlowApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
